@@ -28,6 +28,7 @@ local entry = LOCAL_MAP[game.PlaceId] or LOCAL_MAP.default
 local ok, err = pcall(function()
     local source = loadChunkSource(entry)
     source = source:gsub("https://pastefy%.app/xeldeexf/raw", "https://raw.githubusercontent.com/vquanios1301/vquanchimto/main/02_VQHub_BloxFruits_UI.lua")
+    source = source:gsub("https://raw%.githubusercontent%.com/teddyhubdev/diepvy/refs/heads/main/TeddyHub%.lua", "https://raw.githubusercontent.com/vquanios1301/vquanchimto/main/01_VQHub_BloxFruits.lua")
     source = source:gsub("TeddyHubBananaNotifications", "VQHubBananaNotifications")
     local chunk, compileErr = loadstring(source)
     if not chunk then
