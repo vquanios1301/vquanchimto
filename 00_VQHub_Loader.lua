@@ -1,13 +1,13 @@
 local PLACE_STEAL_AN_EGG = 107778070777162
-local BASE_URL = "https://raw.githubusercontent.com/teddyhubdev/diepvy/refs/heads/main/"
+local BASE_URL = "https://raw.githubusercontent.com/vquanios1301/vquanchimto/main/"
 local LOCAL_MAP = {
     [PLACE_STEAL_AN_EGG] = {
-        localFile = "03_TeddyHub_StealAnEgg.lua",
+        localFile = "03_VQHub_StealAnEgg.lua",
         remoteFile = "StealAnEgg.lua",
     },
     default = {
         localFile = "01_VQHub_BloxFruits.lua",
-        remoteFile = "BloxFruits.lua",
+        remoteFile = "01_VQHub_BloxFruits.lua",
     },
 }
 
