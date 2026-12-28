@@ -3,7 +3,7 @@ local BASE_URL = "https://raw.githubusercontent.com/vquanios1301/vquanchimto/mai
 local LOCAL_MAP = {
     [PLACE_STEAL_AN_EGG] = {
         localFile = "03_VQHub_StealAnEgg.lua",
-        remoteFile = "StealAnEgg.lua",
+        remoteFile = "03_VQHub_StealAnEgg.lua",
     },
     default = {
         localFile = "01_VQHub_BloxFruits.lua",
@@ -29,6 +29,7 @@ local ok, err = pcall(function()
     local source = loadChunkSource(entry)
     source = source:gsub("https://pastefy%.app/xeldeexf/raw", "https://raw.githubusercontent.com/vquanios1301/vquanchimto/main/02_VQHub_BloxFruits_UI.lua")
     source = source:gsub("https://raw%.githubusercontent%.com/teddyhubdev/diepvy/refs/heads/main/TeddyHub%.lua", "https://raw.githubusercontent.com/vquanios1301/vquanchimto/main/01_VQHub_BloxFruits.lua")
+    source = source:gsub("https://raw%.githubusercontent%.com/teddyhubdev/diepvy/refs/heads/main/HopBoss%.lua", "https://raw.githubusercontent.com/vquanios1301/vquanchimto/main/HopBoss.lua")
     source = source:gsub("TeddyHubBananaNotifications", "VQHubBananaNotifications")
     local chunk, compileErr = loadstring(source)
     if not chunk then
